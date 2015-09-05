@@ -1,11 +1,13 @@
-# Introduction #
+# ChaIME Wiki #
 
-Chaime -- Yet Another Japanese Input Method Editor
-
+Google Code でホストされていた Wiki を移転してきました。
+主に入力メソッドワークショップの更新情報です。
 
 # Details #
 
-Chaime is a Japanese input method editor based on Anthy. It aims at
-  * sophisticated unknown word detection
-  * community-based development of dictionaries
-  * application of generalized language model.
+  * [第1回入力メソッドワークショップ](im2008)
+  * [第2回入力メソッドワークショップ](im2010)
+  * [第3回入力メソッドワークショップ](im2011)
+  * [第4回入力メソッドワークショップ](kim2012)
+  * [第5回入力メソッドワークショップ](im2013)
+  * [第6回入力メソッドワークショップ](im2014)
